@@ -1,0 +1,40 @@
+[
+  {
+    "reviewTitle": "Perfect",
+    "reviewDescription": "Nice quality and color as expected",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "R1IZXHXX6SM318",
+    "date": "2026-11-27",
+    "reviewedIn": "Reviewed in the United States on November 27, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R1IZXHXX6SM318",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: c. Sand",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "c. Sand"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AHUNIPMXDWM3QC6O6ZY525HF4NVQ/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AHUNIPMXDWM3QC6O6ZY525HF4NVQ",
+    "position": 1,
+    "totalCategoryRatings": 5971,
+    "totalCategoryReviews": 1275,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B09HSSGZ5D?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B09HSSGZ5D&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B09HSSGZ5D",
+    "productOriginalAsin": "B09HSSGZ5D",
+    "variantAsin": "B09HSSGZ5D",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B09HSSGZ5D",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]

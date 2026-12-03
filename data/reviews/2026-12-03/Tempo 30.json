@@ -1,0 +1,78 @@
+[
+  {
+    "reviewTitle": "Sounds good but no one can hear me on the phone",
+    "reviewDescription": "Sounds good but no one can hear me on the phone",
+    "ratingScore": 2,
+    "reviewImages": [],
+    "reviewId": "R27TQ13LAG3QKI",
+    "date": "2026-11-30",
+    "reviewedIn": "Reviewed in the United States on November 30, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R27TQ13LAG3QKI",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: C. Rose Gold",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "C. Rose Gold"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AHDCVGFUAC24GTMREUQA3LG3KUDQ/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AHDCVGFUAC24GTMREUQA3LG3KUDQ",
+    "position": 1,
+    "totalCategoryRatings": 13788,
+    "totalCategoryReviews": 4463,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0BTJ7SJBD?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0BTJ7SJBD&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0BTJ7SJBD",
+    "productOriginalAsin": "B0BTJ7SJBD",
+    "variantAsin": "B0BTJ7SJBD",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0BTJ7SJBD",
+    "country": "United States",
+    "countryCode": "US"
+  },
+  {
+    "reviewTitle": "These do not feel like mini earbuds",
+    "reviewDescription": "These do not feel like mini earbuds. I've used them several times and every time they make my ears hurt. If you have small ear canals I would suggest jlab minis.",
+    "ratingScore": 1,
+    "reviewImages": [],
+    "reviewId": "RP0YFDQY00L8F",
+    "date": "2026-11-29",
+    "reviewedIn": "Reviewed in the United States on November 29, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/RP0YFDQY00L8F",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: C. Rose Gold",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "C. Rose Gold"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AE377VARBPQWJYVFO3OEHDPO3CUQ/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AE377VARBPQWJYVFO3OEHDPO3CUQ",
+    "position": 2,
+    "totalCategoryRatings": 13788,
+    "totalCategoryReviews": 4463,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0BTJ7SJBD?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0BTJ7SJBD&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0BTJ7SJBD",
+    "productOriginalAsin": "B0BTJ7SJBD",
+    "variantAsin": "B0BTJ7SJBD",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0BTJ7SJBD",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]
