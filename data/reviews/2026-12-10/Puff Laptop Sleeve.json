@@ -1,0 +1,116 @@
+[
+  {
+    "reviewTitle": "It's a great case and my grand daughter favorite color",
+    "reviewDescription": "It's a great case and my grand daughter favorite color",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "R1GZ5EEJDHPFDF",
+    "date": "2026-12-07",
+    "reviewedIn": "Reviewed in the United States on December 7, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R1GZ5EEJDHPFDF",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: i. Lilac",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "i. Lilac"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AGBT4XCT43RRXA6SJ2DXXYCLEWLA/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AGBT4XCT43RRXA6SJ2DXXYCLEWLA",
+    "position": 1,
+    "totalCategoryRatings": 5979,
+    "totalCategoryReviews": 1278,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0GZRMYXRM?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0GZRMYXRM&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0GZRMYXRM",
+    "productOriginalAsin": "B0GZRMYXRM",
+    "variantAsin": "B0GZRMYXRM",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0GZRMYXRM",
+    "country": "United States",
+    "countryCode": "US"
+  },
+  {
+    "reviewTitle": "Arrived on time",
+    "reviewDescription": "great product.",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "RJ24451Y4F948",
+    "date": "2026-12-06",
+    "reviewedIn": "Reviewed in the United States on December 6, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/RJ24451Y4F948",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: l. Black Leopard",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "l. Black Leopard"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AEPMAULN3BI7F3BIT5GICOSUC4JA/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AEPMAULN3BI7F3BIT5GICOSUC4JA",
+    "position": 2,
+    "totalCategoryRatings": 5979,
+    "totalCategoryReviews": 1278,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0GZRMYXRM?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0GZRMYXRM&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0GZRMYXRM",
+    "productOriginalAsin": "B0GZRMYXRM",
+    "variantAsin": "B0GZRMYXRM",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0GZRMYXRM",
+    "country": "United States",
+    "countryCode": "US"
+  },
+  {
+    "reviewTitle": "Great Laptop Sleeve",
+    "reviewDescription": "Loved. Fits laptop perfectly and protects against daily bumps. Feels luxurious.",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "R189KT26MU6W3B",
+    "date": "2026-12-05",
+    "reviewedIn": "Reviewed in the United States on December 5, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R189KT26MU6W3B",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: c. Sand",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "c. Sand"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AEMOEMQ67OS2HFABOSEOQ7KHUZ3Q/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AEMOEMQ67OS2HFABOSEOQ7KHUZ3Q",
+    "position": 3,
+    "totalCategoryRatings": 5979,
+    "totalCategoryReviews": 1278,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0GZRMYXRM?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0GZRMYXRM&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0GZRMYXRM",
+    "productOriginalAsin": "B0GZRMYXRM",
+    "variantAsin": "B0GZRMYXRM",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0GZRMYXRM",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]

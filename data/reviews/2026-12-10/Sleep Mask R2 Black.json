@@ -1,0 +1,35 @@
+[
+  {
+    "reviewTitle": "College student gift.",
+    "reviewDescription": "I got this as a gift for a college student and he loved it.",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "R3IZAS8V6NM14P",
+    "date": "2026-12-04",
+    "reviewedIn": "Reviewed in the United States on December 4, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R3IZAS8V6NM14P",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": null,
+    "variantAttributes": null,
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AH32BCNGLJPH3UXB4ZLRJSA7D3NA/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AH32BCNGLJPH3UXB4ZLRJSA7D3NA",
+    "position": 1,
+    "totalCategoryRatings": 71,
+    "totalCategoryReviews": 64,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0HKQ8CJ2N?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0HKQ8CJ2N&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0HKQ8CJ2N",
+    "productOriginalAsin": "B0HKQ8CJ2N",
+    "variantAsin": "B0HKQ8CJ2N",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0HKQ8CJ2N",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]

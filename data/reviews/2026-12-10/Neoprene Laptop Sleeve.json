@@ -1,0 +1,40 @@
+[
+  {
+    "reviewTitle": "Good product",
+    "reviewDescription": "A good product. Well made. I bought the wrong size, but I'm ordering a larger size to fit my Surface.",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "R35ESLGMWOZJJ0",
+    "date": "2026-12-08",
+    "reviewedIn": "Reviewed in the United States on December 8, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R35ESLGMWOZJJ0",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: b. Neutral Checker",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "b. Neutral Checker"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AEGCOQIUUVWQHFOVYTOYDWR4L2UQ/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AEGCOQIUUVWQHFOVYTOYDWR4L2UQ",
+    "position": 1,
+    "totalCategoryRatings": 1153,
+    "totalCategoryReviews": 354,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0GYZLNMDW?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0GYZLNMDW&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0GYZLNMDW",
+    "productOriginalAsin": "B0GYZLNMDW",
+    "variantAsin": "B0GYZLNMDW",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0GYZLNMDW",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]

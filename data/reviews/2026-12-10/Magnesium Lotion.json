@@ -1,0 +1,40 @@
+[
+  {
+    "reviewTitle": "Finally something to stop restless leg",
+    "reviewDescription": "Finally something to stop restless leg",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "R3L9R742WR8JBM",
+    "date": "2026-12-07",
+    "reviewedIn": "Reviewed in the United States on December 7, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R3L9R742WR8JBM",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Set name: 4oz Cream Unscented",
+    "variantAttributes": [
+      {
+        "key": "Set name",
+        "value": "4oz Cream Unscented"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AEZ6ZF3I7O4ZMTEXTWEW4EN6FZ4Q/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AEZ6ZF3I7O4ZMTEXTWEW4EN6FZ4Q",
+    "position": 1,
+    "totalCategoryRatings": 411,
+    "totalCategoryReviews": 194,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0FYQC7ZLP?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0FYQC7ZLP&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0FYQC7ZLP",
+    "productOriginalAsin": "B0FYQC7ZLP",
+    "variantAsin": "B0FYQC7ZLP",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0FYQC7ZLP",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]

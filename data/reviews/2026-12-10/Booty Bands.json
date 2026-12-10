@@ -1,0 +1,42 @@
+[
+  {
+    "reviewTitle": "No instruction booklet",
+    "reviewDescription": "Quality n practicality of product are obvious. No instruction booklet but plenty of on line resources about how to Use.",
+    "ratingScore": 4,
+    "reviewImages": [
+      "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81167h7XMvL._SY88.jpg"
+    ],
+    "reviewId": "RN35MMCXU4M4T",
+    "date": "2026-12-05",
+    "reviewedIn": "Reviewed in the United States on December 5, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/RN35MMCXU4M4T",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: Dawn",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "Dawn"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AH7N7L3MMCCWJBKEBMDCEF4RP6CQ/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AH7N7L3MMCCWJBKEBMDCEF4RP6CQ",
+    "position": 1,
+    "totalCategoryRatings": 124,
+    "totalCategoryReviews": 47,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0CJJYD2YM?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0CJJYD2YM&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0CJJYD2YM",
+    "productOriginalAsin": "B0CJJYD2YM",
+    "variantAsin": "B0CJJYD2YM",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0CJJYD2YM",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]
