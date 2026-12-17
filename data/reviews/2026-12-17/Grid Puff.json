@@ -1,0 +1,40 @@
+[
+  {
+    "reviewTitle": "Does its job!",
+    "reviewDescription": "I always drop my devices, and this has protected my laptop so far! It's also cute, but will get dirty after a while and I'm not sure how to clean it...",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "R2TDGQIAEKL419",
+    "date": "2026-12-12",
+    "reviewedIn": "Reviewed in the United States on December 12, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R2TDGQIAEKL419",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: a. Grid Sand",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "a. Grid Sand"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AFOD5DNYWYO4DML7NHFENZDO2LNA/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AFOD5DNYWYO4DML7NHFENZDO2LNA",
+    "position": 1,
+    "totalCategoryRatings": 143,
+    "totalCategoryReviews": 63,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0DLJ9KK54?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0DLJ9KK54&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0DLJ9KK54",
+    "productOriginalAsin": "B0DLJ9KK54",
+    "variantAsin": "B0DLJ9KK54",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0DLJ9KK54",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]
