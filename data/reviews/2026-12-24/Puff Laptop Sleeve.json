@@ -1,0 +1,82 @@
+[
+  {
+    "reviewTitle": "Obsessed with the quality",
+    "reviewDescription": "It’s as soft as a cloud and has plenty of room inside. I like that it’s not too thick but still feels protective, and the fabric seems breathable. I think it’ll be nice to have in the winter. I also liked the packaging. I’d probably just put a bow on the box if I were giving it to someone for Christmas.",
+    "ratingScore": 5,
+    "reviewImages": [
+      "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81BDKMTtvkL._SY88.jpg",
+      "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71SQnrLbwdL._SY88.jpg",
+      "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61McS3HXpdL._SY88.jpg"
+    ],
+    "reviewId": "R2TS3UTAZ67DF2",
+    "date": "2026-12-20",
+    "reviewedIn": "Reviewed in the United States on December 20, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R2TS3UTAZ67DF2",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: c. Sand",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "c. Sand"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AF2X4SCRYXYGXVSJA2F62P5EGI4Q/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AF2X4SCRYXYGXVSJA2F62P5EGI4Q",
+    "position": 1,
+    "totalCategoryRatings": 5999,
+    "totalCategoryReviews": 1286,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0C6NMXDSS?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0C6NMXDSS&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0C6NMXDSS",
+    "productOriginalAsin": "B0C6NMXDSS",
+    "variantAsin": "B0C6NMXDSS",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0C6NMXDSS",
+    "country": "United States",
+    "countryCode": "US"
+  },
+  {
+    "reviewTitle": "Protection",
+    "reviewDescription": "My iPad was protected",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "R2R42VEGLLH8KM",
+    "date": "2026-12-20",
+    "reviewedIn": "Reviewed in the United States on December 20, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R2R42VEGLLH8KM",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: g. Black",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "g. Black"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AHGMFVC53O6PC6D4V3ZJQI76UQNQ/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AHGMFVC53O6PC6D4V3ZJQI76UQNQ",
+    "position": 2,
+    "totalCategoryRatings": 5999,
+    "totalCategoryReviews": 1286,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0C6NMXDSS?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0C6NMXDSS&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0C6NMXDSS",
+    "productOriginalAsin": "B0C6NMXDSS",
+    "variantAsin": "B0C6NMXDSS",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0C6NMXDSS",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]

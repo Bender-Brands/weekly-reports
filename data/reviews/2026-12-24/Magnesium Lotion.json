@@ -1,0 +1,40 @@
+[
+  {
+    "reviewTitle": "I like the smell and it seems to work well",
+    "reviewDescription": "I like the smell and it seems to work well 90 percent of the time",
+    "ratingScore": 4,
+    "reviewImages": [],
+    "reviewId": "RLN0K8Y5V1EEQ",
+    "date": "2026-12-18",
+    "reviewedIn": "Reviewed in the United States on December 18, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/RLN0K8Y5V1EEQ",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Set name: 4oz Cream",
+    "variantAttributes": [
+      {
+        "key": "Set name",
+        "value": "4oz Cream"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AHSNQ2FHQWTKU4WHZT7STAEUGWUA/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AHSNQ2FHQWTKU4WHZT7STAEUGWUA",
+    "position": 1,
+    "totalCategoryRatings": 417,
+    "totalCategoryReviews": 195,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0H2FXYT22?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0H2FXYT22&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0H2FXYT22",
+    "productOriginalAsin": "B0H2FXYT22",
+    "variantAsin": "B0H2FXYT22",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0H2FXYT22",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]

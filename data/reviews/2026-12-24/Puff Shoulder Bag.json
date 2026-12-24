@@ -1,0 +1,40 @@
+[
+  {
+    "reviewTitle": "Great buy!",
+    "reviewDescription": "Gave it away but she loves it!",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "R1KSU0GQY8T00B",
+    "date": "2026-12-21",
+    "reviewedIn": "Reviewed in the United States on December 21, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R1KSU0GQY8T00B",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: 2. Latte",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "2. Latte"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AGLNYJWJXD6MCQ7733URPDSGR3AA/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AGLNYJWJXD6MCQ7733URPDSGR3AA",
+    "position": 1,
+    "totalCategoryRatings": 177,
+    "totalCategoryReviews": 65,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0DLJMNGTS?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0DLJMNGTS&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0DLJMNGTS",
+    "productOriginalAsin": "B0DLJMNGTS",
+    "variantAsin": "B0DLJMNGTS",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0DLJMNGTS",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]

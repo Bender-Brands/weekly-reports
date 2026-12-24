@@ -1,0 +1,40 @@
+[
+  {
+    "reviewTitle": "Worth the money",
+    "reviewDescription": "Great bag! Color is perfect and very sturdy",
+    "ratingScore": 5,
+    "reviewImages": [],
+    "reviewId": "R3FOBZTRQOTXY",
+    "date": "2026-12-18",
+    "reviewedIn": "Reviewed in the United States on December 18, 2026",
+    "reviewUrl": "https://www.amazon.com/gp/customer-reviews/R3FOBZTRQOTXY",
+    "reviewReaction": null,
+    "isVerified": true,
+    "isAmazonVine": false,
+    "variant": "Color: Army",
+    "variantAttributes": [
+      {
+        "key": "Color",
+        "value": "Army"
+      }
+    ],
+    "userProfileLink": "https://www.amazon.com/gp/profile/amzn1.account.AHKMXZ5MXZGHB5KDL3IGEXKWIZJA/ref=cm_cr_arp_d_gw_btm",
+    "userId": "AHKMXZ5MXZGHB5KDL3IGEXKWIZJA",
+    "position": 1,
+    "totalCategoryRatings": 472,
+    "totalCategoryReviews": 154,
+    "reviewCategoryUrl": "https://www.amazon.com/product-reviews/B0C7BFPMK7?pageNumber=1&filterByStar=all_stars&sortBy=recent&formatType=all_formats&asin=B0C7BFPMK7&reftag=cm_cr_arp_d_paging_btm_next_1&scope=reviewsAjax0",
+    "filterByRating": "allStars",
+    "filterByKeyword": null,
+    "productAsin": "B0C7BFPMK7",
+    "productOriginalAsin": "B0C7BFPMK7",
+    "variantAsin": "B0C7BFPMK7",
+    "product": {
+      "price": null,
+      "listPrice": null
+    },
+    "input": "https://www.amazon.com/dp/B0C7BFPMK7",
+    "country": "United States",
+    "countryCode": "US"
+  }
+]
